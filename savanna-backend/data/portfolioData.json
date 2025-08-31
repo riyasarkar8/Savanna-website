@@ -1,0 +1,130 @@
+{
+ "man": [
+   {
+      "id": 1,
+      "name": "Men's Jacket",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.r7rLE0ypCI6awOwHZ7Xt_gHaLH?pid=Api&P=0&h=180",
+      "description": "Stylish men's jacket for all seasons."
+    },
+    {
+      "id": 2,
+      "name": "Casual Shirt",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.abVpUqm8D8lF6fuZLM2h2gAAAA?pid=Api&P=0&h=180+9-",
+      "description": "Comfortable casual shirt perfect for daily wear."
+    },
+    {
+      "id": 3,
+      "name": "Formal Suit",
+      "image": "https://i.pinimg.com/736x/06/7b/3f/067b3ffe8cba6df3baeb9bc484f9f3e7.jpg",
+      "description": "Elegant formal suit for business and events."
+    },
+    {
+      "id": 4,
+      "name": "Denim Jeans",
+      "image": "https://i.pinimg.com/originals/a6/47/82/a64782d078f9a6e987c883623267fc2a.jpg",
+      "description": "Classic denim jeans with a modern fit."
+    },
+    {
+      "id": 5,
+      "name": "Leather Boots",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.0IjiW9JSF9E4dL6_hR9xdgHaLJ?pid=Api&P=0&h=180",
+      "description": "Durable leather boots for rugged style."
+    }
+  ],
+  "woman": [
+    {
+      "id": 1,
+      "name": "Women's Dress",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.md8-itCD2eFOovpSxwo4zgHaLH?pid=Api&P=0&h=180",
+      "description": "Elegant dress for special occasions."
+    },
+    {
+      "id": 2,
+      "name": "Summer Top",
+      "image": "https://i.pinimg.com/originals/c6/43/1f/c6431fbd460e4339142bb8e83f5fd278.jpg",
+      "description": "Light and breezy summer top."
+    },
+    {
+      "id": 3,
+      "name": "Evening Gown",
+      "image": "http://www.fashiondivadesign.com/wp-content/uploads/2013/04/Evening-Gowns-23.jpg",
+      "description": "Gorgeous evening gown for formal events."
+    },
+    {
+      "id": 4,
+      "name": "Leather Handbag",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.lY1ooztSu18LBepKiXxCowHaHa?pid=Api&P=0&h=180",
+      "description": "Stylish leather handbag with multiple compartments."
+    },
+    {
+      "id": 5,
+      "name": "High Heels",
+      "image": "https://i.etsystatic.com/35711546/r/il/f7ab37/4853994545/il_1140xN.4853994545_1vl5.jpg",
+      "description": "Elegant high heels for special occasions."
+    }
+  ],
+  "child": [
+    {
+      "id": 1,
+      "name": "Kids T-shirt",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.0pQW11BT7ANbfQDzggg3lwHaHa?pid=Api&P=0&h=180",
+      "description": "Comfortable and colorful T-shirt for kids."
+    },
+    {
+      "id": 2,
+      "name": "Kids Shorts",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.2xXdcSqhdxX_KrpwqlfyKAHaHa?pid=Api&P=0&h=180",
+      "description": "Lightweight shorts perfect for playtime."
+    },
+    {
+      "id": 3,
+      "name": "Kids Hoodie",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.M1i3JUcbImiqoWQbkdaKLQHaLU?pid=Api&P=0&h=180",
+      "description": "Warm and cozy hoodie for chilly days."
+    },
+    {
+      "id": 4,
+      "name": "Kids Sneakers",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.YxG8LhPwKy-KIF7ghV8BNQHaHa?pid=Api&P=0&h=180",
+      "description": "Durable sneakers for active kids."
+    },
+    {
+      "id": 5,
+      "name": "Kids Backpack",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.r2jvWcp43QL-MhGdyIPjbQHaLG?pid=Api&P=0&h=180",
+      "description": "Colorful backpack for school and outings."
+    }
+  ],
+  "beautyProducts": [
+    {
+      "id": 1,
+      "name": "Lipstick",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.kIo74_n1iTR8F4hltrA6KwHaEH?pid=Api&P=0&h=180",
+      "description": "Long-lasting matte lipstick."
+    },
+    {
+      "id": 2,
+      "name": "Eyeliner",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.7cvG1tS-eRVzZ2RZsPEn8gHaE1?pid=Api&P=0&h=180",
+      "description": "Waterproof eyeliner for sharp looks."
+    },
+    {
+      "id": 3,
+      "name": "Perfume",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.xWAEe6CopFB-oeFKbFa0nAHaHa?pid=Api&P=0&h=180",
+      "description": "Fresh and floral fragrance."
+    },
+    {
+      "id": 4,
+      "name": "Nail Polish",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.3naikdmFzc5Czisa7_48WwHaFk?pid=Api&P=0&h=180",
+      "description": "Vibrant nail polish with long-lasting color."
+    },
+    {
+      "id": 5,
+      "name": "Makeup Kit",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.bqON0PyVy1ZuQhQ0tLfKjAHaDd?pid=Api&P=0&h=180",
+      "description": "Complete makeup kit for all occasions."
+    }
+  ]
+}
